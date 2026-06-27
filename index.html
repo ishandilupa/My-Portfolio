@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishan Dilupa | Software Engineer & Data Analyst Portfolio</title>
+  <meta name="description" content="Personal portfolio of Ishan Dilupa, a Software Engineering Undergraduate, Mobile & Web Developer, and Data Analyst specializing in Flutter, IoT, and Business Intelligence.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        ishan.<span>dilupa</span>
+        <span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="cv.pdf" class="btn btn-nav" download="Ishan_Dilupa_CV.pdf">
+          <span>Download CV</span>
+          <i data-lucide="download" class="icon-sm"></i>
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-menu">
+    <nav class="mobile-nav-links">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="cv.pdf" class="btn btn-mobile-download" download="Ishan_Dilupa_CV.pdf">
+        <span>Download CV</span>
+        <i data-lucide="download" class="icon-sm"></i>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-in">
+          <span class="badge-dot"></span>
+          <span>Available for Projects & Internships</span>
+        </div>
+        
+        <h1 class="hero-title animate-fade-in-up">
+          Hi, I'm <span class="highlight">Ishan Dilupa</span>
+        </h1>
+        
+        <p class="hero-subtitle animate-fade-in-up delay-1">
+          Software Engineering Undergraduate <span class="divider">|</span> Mobile & Web Developer <span class="divider">|</span> Data & Business Intelligence Enthusiast
+        </p>
+        
+        <div class="hero-ctas animate-fade-in-up delay-2">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i data-lucide="arrow-right" class="icon-md"></i>
+          </a>
+          <a href="cv.pdf" class="btn btn-secondary" download="Ishan_Dilupa_CV.pdf">
+            <span>Download CV</span>
+            <i data-lucide="download" class="icon-md"></i>
+          </a>
+        </div>
+        
+        <div class="hero-socials animate-fade-in-up delay-3">
+          <span class="socials-label">Connect:</span>
+          <div class="social-pills">
+            <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="social-pill github-pill" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/ishan-dilupa-1b518a40b" target="_blank" rel="noopener noreferrer" class="social-pill linkedin-pill" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:dolamullageishandilupa@gmail.com" class="social-pill email-pill" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-visual animate-fade-in delay-2">
+        <div class="hero-visual-card">
+          <div class="card-header">
+            <div class="dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">ishan_dilupa.py</span>
+          </div>
+          <div class="card-body">
+            <pre><code><span class="keyword">class</span> <span class="class-name">Engineer</span>:
+    <span class="keyword">def</span> <span class="method">__init__</span>(<span class="param">self</span>):
+        <span class="param">self</span>.name = <span class="string">"Ishan Dilupa"</span>
+        <span class="param">self</span>.education = <span class="string">"SLTC Research University"</span>
+        <span class="param">self</span>.focus_areas = [
+            <span class="string">"Mobile Apps"</span>, 
+            <span class="string">"Data Analytics"</span>, 
+            <span class="string">"IoT"</span>
+        ]
+
+    <span class="keyword">def</span> <span class="method">get_skills</span>(<span class="param">self</span>):
+        <span class="keyword">return</span> {
+            <span class="string">"frontend"</span>: [<span class="string">"Flutter"</span>, <span class="string">"HTML/CSS"</span>, <span class="string">"JS"</span>],
+            <span class="string">"backend"</span>: [<span class="string">"Python"</span>, <span class="string">"Java"</span>, <span class="string">"MySQL"</span>],
+            <span class="string">"data"</span>: [<span class="string">"Power BI"</span>, <span class="string">"Analysis"</span>]
+        }
+
+<span class="comment"># Outputting state...</span>
+print(<span class="string">"Ready to build smart digital solutions!"</span>)</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag font-accent">01. Background</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-text-card">
+          <p class="about-lead">
+            I am a passionate Software Engineering undergraduate at SLTC Research University with a strong background in building smart, user-centric digital solutions.
+          </p>
+          <p class="about-body">
+            My expertise bridges the gap between robust mobile app development and data-driven insights. I specialize in Flutter, full-stack web applications, IoT ecosystems, and extracting actionable business intelligence through modern data analytics tools.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon green-bg">
+                <i data-lucide="smartphone"></i>
+              </div>
+              <div class="highlight-info">
+                <h3>Mobile & Web</h3>
+                <p>Cross-platform apps & modern web dev</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon blue-bg">
+                <i data-lucide="bar-chart-3"></i>
+              </div>
+              <div class="highlight-info">
+                <h3>Data Analytics</h3>
+                <p>Actionable BI dashboards & reporting</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon purple-bg">
+                <i data-lucide="cpu"></i>
+              </div>
+              <div class="highlight-info">
+                <h3>IoT & Smart Tech</h3>
+                <p>Connecting hardware with software</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-meta-card">
+          <div class="meta-inner">
+            <div class="meta-avatar">
+              <div class="avatar-wrapper">
+                <img src="assets/profile.jpeg" alt="Ishan Dilupa" class="profile-img" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" style="display: none;">
+                <div class="avatar-fallback">
+                  <i data-lucide="user" class="avatar-icon"></i>
+                </div>
+              </div>
+            </div>
+            <div class="meta-info-list">
+              <div class="meta-info-row">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Galle, Sri Lanka</span>
+              </div>
+              <div class="meta-info-row">
+                <span class="meta-label">Education</span>
+                <span class="meta-value">SLTC Research University</span>
+              </div>
+              <div class="meta-info-row">
+                <span class="meta-label">Field</span>
+                <span class="meta-value">BSc (Hons) in Software Engineering</span>
+              </div>
+              <div class="meta-info-row">
+                <span class="meta-label">Languages</span>
+                <span class="meta-value">English, Sinhala</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section (Bento Grid) -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag font-accent">02. Stack</span>
+        <h2 class="section-title">Technical Expertise</h2>
+      </div>
+      
+      <!-- Bento Grid for Skills -->
+      <div class="skills-bento-grid">
+        
+        <!-- Card 1: Programming & Frameworks -->
+        <div class="bento-card bento-green scroll-animate">
+          <div class="bento-card-header">
+            <div class="bento-icon-wrapper green-text">
+              <i data-lucide="code-2"></i>
+            </div>
+            <h3>Programming & Frameworks</h3>
+          </div>
+          <p class="bento-card-desc">Core syntax and libraries for building scalable cross-platform systems.</p>
+          <div class="tags-container">
+            <span class="skill-tag"><i data-lucide="terminal" class="tag-icon"></i>Python</span>
+            <span class="skill-tag"><i data-lucide="coffee" class="tag-icon"></i>Java</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">Kotlin</span>
+            <span class="skill-tag">Swift</span>
+            <span class="skill-tag"><i data-lucide="zap" class="tag-icon"></i>Dart</span>
+            <span class="skill-tag">Flutter</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">C# (.NET MAUI/Xamarin)</span>
+            <span class="skill-tag"><i data-lucide="atom" class="tag-icon"></i>React.js</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Web & Mobile Development -->
+        <div class="bento-card bento-blue scroll-animate">
+          <div class="bento-card-header">
+            <div class="bento-icon-wrapper blue-text">
+              <i data-lucide="smartphone"></i>
+            </div>
+            <h3>Web & Mobile Development</h3>
+          </div>
+          <p class="bento-card-desc">Designing highly responsive user interfaces and full-stack solutions.</p>
+          <div class="tags-container">
+            <span class="skill-tag">Frontend Development</span>
+            <span class="skill-tag">Backend Development</span>
+            <span class="skill-tag"><i data-lucide="split" class="tag-icon"></i>REST API Development</span>
+            <span class="skill-tag"><i data-lucide="link" class="tag-icon"></i>API Integration</span>
+            <span class="skill-tag"><i data-lucide="layout" class="tag-icon"></i>Responsive UI Design</span>
+            <span class="skill-tag">Cross-Platform Apps (Flutter)</span>
+            <span class="skill-tag">React Native</span>
+            <span class="skill-tag">.NET MAUI/Xamarin</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Machine Learning & AI -->
+        <div class="bento-card bento-purple scroll-animate">
+          <div class="bento-card-header">
+            <div class="bento-icon-wrapper purple-text">
+              <i data-lucide="brain-circuit"></i>
+            </div>
+            <h3>Machine Learning & AI</h3>
+          </div>
+          <p class="bento-card-desc">Harnessing advanced modeling, analysis, and computer vision architectures.</p>
+          <div class="tags-container">
+            <span class="skill-tag">Data Preprocessing</span>
+            <span class="skill-tag"><i data-lucide="bar-chart-3" class="tag-icon"></i>Data Analysis</span>
+            <span class="skill-tag">Model Training</span>
+            <span class="skill-tag">Predictive Modeling</span>
+            <span class="skill-tag">Driver Behavior Monitoring (AI)</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Database Management -->
+        <div class="bento-card bento-coral scroll-animate">
+          <div class="bento-card-header">
+            <div class="bento-icon-wrapper coral-text">
+              <i data-lucide="database"></i>
+            </div>
+            <h3>Database Management</h3>
+          </div>
+          <p class="bento-card-desc">Designing schema architectures and optimizing structured relational/NoSQL query pipelines.</p>
+          <div class="tags-container">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Prisma ORM</span>
+            <span class="skill-tag"><i data-lucide="table-2" class="tag-icon"></i>Database Design</span>
+            <span class="skill-tag"><i data-lucide="binary" class="tag-icon"></i>CRUD Operations</span>
+          </div>
+        </div>
+
+        <!-- Card 5: Testing Tools & Platforms -->
+        <div class="bento-card bento-yellow scroll-animate">
+          <div class="bento-card-header">
+            <div class="bento-icon-wrapper yellow-text">
+              <i data-lucide="terminal"></i>
+            </div>
+            <h3>Testing Tools & Platforms</h3>
+          </div>
+          <p class="bento-card-desc">Deploying, debugging, and maintaining software product lifecycle integrations.</p>
+          <div class="tags-container">
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag"><i data-lucide="git-branch" class="tag-icon"></i>Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag"><i data-lucide="bug" class="tag-icon"></i>Debugging</span>
+            <span class="skill-tag">Version Control</span>
+            <span class="skill-tag"><i data-lucide="check-square" class="tag-icon"></i>Software Testing</span>
+          </div>
+        </div>
+
+        <!-- Card 6: Problem Solving & Algorithms -->
+        <div class="bento-card bento-cyan scroll-animate">
+          <div class="bento-card-header">
+            <div class="bento-icon-wrapper cyan-text">
+              <i data-lucide="cpu"></i>
+            </div>
+            <h3>Problem Solving & Algorithms</h3>
+          </div>
+          <p class="bento-card-desc">Applying OOP paradigms and data structure algorithms to solve complex challenges.</p>
+          <div class="tags-container">
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag"><i data-lucide="code" class="tag-icon"></i>Data Structures & Algorithms</span>
+            <span class="skill-tag"><i data-lucide="help-circle" class="tag-icon"></i>Problem Solving</span>
+            <span class="skill-tag"><i data-lucide="bug-play" class="tag-icon"></i>Debugging</span>
+            <span class="skill-tag"><i data-lucide="line-chart" class="tag-icon"></i>Analytical Thinking</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag font-accent">03. Portfolio</span>
+        <h2 class="section-title">Selected Projects</h2>
+      </div>
+      
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1 -->
+        <div class="project-card project-featured scroll-animate">
+          <div class="project-image-wrapper">
+            <img src="assets/project_powerbi.png" alt="Power BI Business Intelligence Dashboard" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Power BI Business Intelligence Dashboard</h3>
+            <p class="project-desc">
+              Developed interactive dashboards to analyze complex datasets, creating clean visual tracking models for business metrics.
+            </p>
+            <div class="project-tags">
+              <span class="proj-tag">Power BI</span>
+              <span class="proj-tag">Data Analysis</span>
+              <span class="proj-tag">DAX</span>
+              <span class="proj-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card scroll-animate">
+          <div class="project-image-wrapper">
+            <img src="assets/project_iot.png" alt="Smart Room Management System" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Smart Room Management System (IoT)</h3>
+            <p class="project-desc">
+              Built an IoT-based smart door lock featuring facial recognition and remote mobile application control.
+            </p>
+            <div class="project-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">ESP32</span>
+              <span class="proj-tag">Flutter</span>
+              <span class="proj-tag">OpenCV</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card scroll-animate">
+          <div class="project-image-wrapper">
+            <img src="assets/project_nic.png" alt="Sri Lankan NIC Decoder" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Sri Lankan NIC Decoder</h3>
+            <p class="project-desc">
+              A cross-platform mobile application that parses national identity card details to instantly extract and validate age, gender, and voting eligibility.
+            </p>
+            <div class="project-tags">
+              <span class="proj-tag">Flutter</span>
+              <span class="proj-tag">Dart</span>
+              <span class="proj-tag">Data Validation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card scroll-animate">
+          <div class="project-image-wrapper">
+            <img src="assets/project_learning.png" alt="Linguistack ICT Platform" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Linguistack - Bilingual ICT Learning</h3>
+            <p class="project-desc">
+              An interactive web platform designed to improve ICT literacy for Sri Lankan students using structured bilingual learning tracks.
+            </p>
+            <div class="project-tags">
+              <span class="proj-tag">UI/UX</span>
+              <span class="proj-tag">Web Development</span>
+              <span class="proj-tag">Curriculum Flow</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card scroll-animate">
+          <div class="project-image-wrapper">
+            <img src="assets/project_railshot.png" alt="The Rail Shot Mobile Game" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">The Rail Shot</h3>
+            <p class="project-desc">
+              An engaging, fast-paced mobile arcade game featuring precise physics-based shooting mechanics and dynamic rail navigation challenges.
+            </p>
+            <div class="project-tags">
+              <span class="proj-tag">C#</span>
+              <span class="proj-tag">Unity Game Engine</span>
+              <span class="proj-tag">UnityEngine</span>
+              <span class="proj-tag">UnityEngine.Rendering</span>
+              <span class="proj-tag">UnityEngine.Rendering.Universal</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Message Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag font-accent">04. Connection</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Contact Info (Left) -->
+        <div class="contact-info-card scroll-animate">
+          <h3 class="contact-card-title">Let's build something beautiful.</h3>
+          <p class="contact-card-desc">
+            Have an interesting project, job opportunity, or just want to chat about software engineering, data analytics, or smart IoT technology? Drop a message!
+          </p>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="detail-icon blue-bg">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="detail-info">
+                <span>Email Me</span>
+                <a href="mailto:dolamullageishandilupa@gmail.com" class="detail-link">dolamullageishandilupa@gmail.com</a>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <div class="detail-icon green-bg">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div class="detail-info">
+                <span>Location</span>
+                <span class="detail-text">Galle, Sri Lanka</span>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <div class="detail-icon purple-bg">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+              <div class="detail-info">
+                <span>University</span>
+                <span class="detail-text">SLTC Research University</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact-social-pills">
+            <a href="https://github.com/ishandilupa" target="_blank" rel="noopener noreferrer" class="social-pill github-pill" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/ishan-dilupa-1b518a40b" target="_blank" rel="noopener noreferrer" class="social-pill linkedin-pill" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Contact Form (Right) -->
+        <div class="contact-form-card scroll-animate">
+          <h3 class="contact-card-title">Send Me a Message</h3>
+          <form id="contactForm" class="portfolio-form" action="#" method="POST">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="emailAddress">Email Address</label>
+                <input type="email" id="emailAddress" name="emailAddress" required placeholder="john@example.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="Project Collaboration">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Hi Ishan, I'd like to discuss..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-submit">
+              <span>Send Message</span>
+              <i data-lucide="send" class="icon-sm"></i>
+            </button>
+          </form>
+          
+          <!-- Success State Display -->
+          <div id="formSuccess" class="form-success-state hidden">
+            <div class="success-icon-wrapper">
+              <i data-lucide="check-circle-2"></i>
+            </div>
+            <h4>Message Sent Successfully!</h4>
+            <p>Thank you, <span id="senderName">Visitor</span>. I'll get back to you as soon as possible.</p>
+            <button id="resetFormBtn" class="btn btn-secondary btn-sm">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="portfolio-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <p class="copyright">&copy; 2026 Ishan Dilupa. All Rights Reserved.</p>
+      </div>
+      <div class="footer-right">
+        <p class="built-with">
+          Designed & Built with <i data-lucide="heart" class="heart-icon"></i> &amp; Vanilla CSS
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
